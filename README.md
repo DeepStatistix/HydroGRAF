@@ -328,6 +328,39 @@ This work contributes to:
 
 ---
 
+## 📖 Citation
+
+If you use this work, please cite both the software and the dataset:
+
+**Software (HydroGRAF):**
+Gul, A. (2026). *DeepStatistix/HydroGRAF: HydroGRAF v1.2 – Zenodo trigger release (V1.2)*. Zenodo.
+https://doi.org/10.5281/zenodo.19332541
+
+**Dataset (ERA5-Land Jhelum Basin):**
+Gul, A. (2026). *ERA5-Land Meteorological Dataset for Jhelum Basin (HydroGRAF Study) (1.2)* [Data set]. Zenodo.
+https://doi.org/10.5281/zenodo.19332576
+
+### BibTeX
+
+```bibtex
+@software{gul2026hydrograf,
+  author       = {Gul, Aqib},
+  title        = {HydroGRAF v1.2 – Hybrid discharge reconstruction and basin-aware streamflow forecasting},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.19332541}
+}
+
+@dataset{gul2026era5,
+  author       = {Gul, Aqib},
+  title        = {ERA5-Land Meteorological Dataset for Jhelum Basin (HydroGRAF Study)},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.19332576}
+}
+```
+---
+
 # ⭐ Final Note
 
 If you find this useful:
